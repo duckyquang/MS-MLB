@@ -2,9 +2,10 @@
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 
-# Example external model registry for ms_ml_benchmark v2.py
-# Provide either an estimator instance or (estimator, param_grid) pairs.
-# If you want pretrained models, save them as .joblib/.pkl and pass the directory.
+# Example external model registry.
+#   python run_benchmark.py --external-models examples/external_models.py
+# Each entry is either an estimator instance or an (estimator, param_grid) pair.
+# For pretrained models, save them as .joblib/.pkl and pass the file or directory.
 
 EXTERNAL_MODELS = {
     "External Logistic Regression": (
